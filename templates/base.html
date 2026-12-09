@@ -1,0 +1,18 @@
+<!-- templates/base.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>{% block titulo %}Mi sitio personal{% endblock titulo %}</title>
+</head>
+<body>
+  <header>
+    <a href="{% url 'inicio' %}">Inicio</a> |
+    <a href="{% url 'acerca_de' %}">Acerca de</a>
+  </header>
+  <main>
+    {% block contenido %}
+    {% endblock contenido %}
+  </main>
+</body>
+</html>
