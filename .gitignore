@@ -1,6 +1,11 @@
-﻿.venv/
+
+.venv/
+.venv_anterior/
 __pycache__/
 *.py[cod]
 db.sqlite3
 .env
+.env.*
+!.env.example
 staticfiles/
+.vscode/

@@ -24,7 +24,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = env.str("SECRET_KEY")  # nuevo
+
+SECRET_KEY = env.str("SECRET_KEY")
+
+SECRET_KEY = "django-insecure-r43lpv!nvl^g+x()j*dk3g3-=(=%%hv^gwx$nyvds8qh19qox6"
+
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = env.bool("DEBUG", default=False)  # nuevo
@@ -42,12 +46,19 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+<<<<<<< HEAD
     "paginas",
+=======
+    "paginas.apps.PaginasConfig",
+>>>>>>> d700c8f (Descripcion del cambio)
 ]
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+<<<<<<< HEAD
     "whitenoise.middleware.WhiteNoiseMiddleware",  # nuevo
+=======
+>>>>>>> d700c8f (Descripcion del cambio)
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
@@ -61,7 +72,11 @@ ROOT_URLCONF = "config.urls"
 TEMPLATES = [
     {
         "BACKEND": "django.template.backends.django.DjangoTemplates",
+<<<<<<< HEAD
         "DIRS": [BASE_DIR / "templates"],
+=======
+        "DIRS": [BASE_DIR / "plantillas"],
+>>>>>>> d700c8f (Descripcion del cambio)
         "APP_DIRS": True,
         "OPTIONS": {
             "context_processors": [
@@ -72,6 +87,10 @@ TEMPLATES = [
         },
     },
 ]
+<<<<<<< HEAD
+=======
+ROOT_URLCONF = "config.urls"
+>>>>>>> d700c8f (Descripcion del cambio)
 
 WSGI_APPLICATION = "config.wsgi.application"
 
@@ -109,9 +128,15 @@ AUTH_PASSWORD_VALIDATORS = [
 # Internationalization
 # https://docs.djangoproject.com/en/5.2/topics/i18n/
 
+<<<<<<< HEAD
 LANGUAGE_CODE = "es-mx"
 
 TIME_ZONE = "America/Mexico_City"
+=======
+LANGUAGE_CODE = "en-us"
+
+TIME_ZONE = "UTC"
+>>>>>>> d700c8f (Descripcion del cambio)
 
 USE_I18N = True
 
@@ -122,6 +147,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 
 STATIC_URL = "static/"
+<<<<<<< HEAD
 STATIC_ROOT = BASE_DIR / "staticfiles"  # nuevo
 STORAGES = {  # nuevo
     "default": {
@@ -131,11 +157,14 @@ STORAGES = {  # nuevo
         "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
     },
 }
+=======
+>>>>>>> d700c8f (Descripcion del cambio)
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+<<<<<<< HEAD
 
 # HTTPS
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")  # nuevo
@@ -143,3 +172,5 @@ SECURE_SSL_REDIRECT = env.bool("SECURE_SSL_REDIRECT", default=False)  # nuevo
 SECURE_HSTS_SECONDS = env.int("SECURE_HSTS_SECONDS", default=0)  # nuevo
 SESSION_COOKIE_SECURE = env.bool("SESSION_COOKIE_SECURE", default=False)  # nuevo
 CSRF_COOKIE_SECURE = env.bool("CSRF_COOKIE_SECURE", default=False)  # nuevo
+=======
+>>>>>>> d700c8f (Descripcion del cambio)

@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+<h1>Pagina de la Empresa</h1>
+<p>La fecha y hora actual es:{%now 'DATETIME_FORMAT' %}</p>
+<p>Existes {{lista_inventario|length}} articulos en inventario</p>
+<ul>
+    {%for elem in lista_inventario %}
+    <li>{{elem}}</li>
+    {%endfor %}
+</ul>
+<p>{{saludo | title}}</p>
+{% comment %}Agregar mas contenido aqui{% endcomment %}
+{% endblock contenido %}

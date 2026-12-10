@@ -1,9 +1,7 @@
-from django.test import TestCase
 from django.test import SimpleTestCase
 from django.urls import reverse
 
 
-# Create your tests here.
 class PruebasPaginaInicio(SimpleTestCase):
     def test_url_existe_en_ubicacion_correcta(self):
         respuesta = self.client.get("/")
