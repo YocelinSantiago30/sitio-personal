@@ -1,0 +1,18 @@
+<!-- templates/proyectos.html -->
+{% extends "base.html" %}
+
+{% block titulo %}Proyectos{% endblock titulo %}
+
+{% block contenido %}
+
+<h1>Mis proyectos</h1>
+
+<ul>
+    {% for proyecto in proyectos %}
+        <li>{{ proyecto }}</li>
+    {% empty %}
+        <li>Todavía no tengo proyectos.</li>
+    {% endfor %}
+</ul>
+
+{% endblock contenido %}
